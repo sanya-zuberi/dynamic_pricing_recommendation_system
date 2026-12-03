@@ -1,0 +1,5 @@
+check,result
+All multipliers within +/-15% of current price,True
+Max peak:off-peak price ratio <= 1.30 in every region/charger/daytype,True
+Regional avg price change within 3pp of national,True
+Same price list for all user types (no identity-based pricing),True

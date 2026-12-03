@@ -1,0 +1,25 @@
+{
+  "baseline_revenue_2024": 4554554.4,
+  "simulated_revenue": 4720723.04,
+  "uplift_pct_base": 3.65,
+  "energy_change_pct_base": -7.06,
+  "uplift_pct_range": [
+    -0.38,
+    6.67
+  ],
+  "empirical_elasticity": 0.008,
+  "config": {
+    "PRICE_FLOOR_CUT": 0.15,
+    "PRICE_CAP_RISE": 0.15,
+    "MAX_PEAK_OFFPEAK_RATIO": 1.3,
+    "REGION_PARITY_TOL": 0.03,
+    "ELASTICITY_SCALE": {
+      "Low sensitivity": -0.5,
+      "Base": -0.8,
+      "High sensitivity": -1.2
+    },
+    "ENGINE_SCENARIO": "Base",
+    "TIER_PEAK_INDEX": 1.5,
+    "TIER_OFFPEAK_INDEX": 0.5
+  }
+}

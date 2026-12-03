@@ -1,0 +1,7 @@
+feature,importance
+month,0.0036683672
+ctype_code,0.013823219
+dow,0.04168146
+region_code,0.06122889
+is_weekend,0.10933603
+hour,0.77026206

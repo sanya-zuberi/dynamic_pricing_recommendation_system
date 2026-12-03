@@ -1,0 +1,3 @@
+model,MAE,RMSE,profile_wMAPE_%
+Seasonal-mean baseline,0.0774,0.1124,12.867
+XGBoost,0.0774,0.1122,12.8787
